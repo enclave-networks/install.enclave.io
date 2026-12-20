@@ -6043,6 +6043,40 @@
         }
       ],
       "ReleaseNotes": null
+    },
+    {
+      "MajorVersion": 2026,
+      "MinorVersion": 12,
+      "BuildVersion": 20,
+      "RevisionVersion": 2241,
+      "ReleaseType": "GA",
+      "ReleaseDate": 1797797199,
+      "HardStop": -1,
+      "TargetEnvironment": "Production",
+      "Packages": [
+        {
+          "Platform": "Windows",
+          "Architecture": "X64",
+          "Url": "https://release.enclave.io/enclave_setup-2026.12.20.2241.exe",
+          "Hash": "dpWtS5pQV0vXi+ATnjGKvYsL958+l+2WfAJFpwUmtCA=",
+          "HashAlg": "Sha256"
+        },
+        {
+          "Platform": "Windows",
+          "Architecture": "X86",
+          "Url": "https://release.enclave.io/enclave_setup-2026.12.20.2241.exe",
+          "Hash": "dpWtS5pQV0vXi+ATnjGKvYsL958+l+2WfAJFpwUmtCA=",
+          "HashAlg": "Sha256"
+        },
+        {
+          "Platform": "Windows",
+          "Architecture": "Arm64",
+          "Url": "https://release.enclave.io/enclave_setup-2026.12.20.2241.exe",
+          "Hash": "dpWtS5pQV0vXi+ATnjGKvYsL958+l+2WfAJFpwUmtCA=",
+          "HashAlg": "Sha256"
+        }
+      ],
+      "ReleaseNotes": null
     }
   ]
 }
