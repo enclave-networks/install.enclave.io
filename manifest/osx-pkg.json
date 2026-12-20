@@ -3963,6 +3963,26 @@
         }
       ],
       "ReleaseNotes": null
+    },
+    {
+      "MajorVersion": 2026,
+      "MinorVersion": 12,
+      "BuildVersion": 20,
+      "RevisionVersion": 1021,
+      "ReleaseType": "GA",
+      "ReleaseDate": 1797796575,
+      "HardStop": -1,
+      "TargetEnvironment": "Production",
+      "Packages": [
+        {
+          "Platform": "Darwin",
+          "Architecture": "X64",
+          "Url": "https://release.enclave.io/enclave_osx-installer-x64-stable-2026.12.20.pkg",
+          "Hash": "o2GafZFq/nO9fGv1f+3aQWpP6JeOF7vE6JfmjvKsXUQ=",
+          "HashAlg": "Sha256"
+        }
+      ],
+      "ReleaseNotes": null
     }
   ]
 }
