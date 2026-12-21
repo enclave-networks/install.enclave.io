@@ -3983,6 +3983,26 @@
         }
       ],
       "ReleaseNotes": null
+    },
+    {
+      "MajorVersion": 2026,
+      "MinorVersion": 12,
+      "BuildVersion": 21,
+      "RevisionVersion": 1023,
+      "ReleaseType": "RC",
+      "ReleaseDate": 1797861579,
+      "HardStop": -1,
+      "TargetEnvironment": "Production",
+      "Packages": [
+        {
+          "Platform": "Darwin",
+          "Architecture": "X64",
+          "Url": "https://release.enclave.io/enclave_osx-installer-x64-unstable-2026.12.21.pkg",
+          "Hash": "Lejr+8FjZz5HXdIp2zROA9lB/IUHcHgLi2S5RbeS35I=",
+          "HashAlg": "Sha256"
+        }
+      ],
+      "ReleaseNotes": null
     }
   ]
 }
