@@ -12535,6 +12535,40 @@
         }
       ],
       "ReleaseNotes": null
+    },
+    {
+      "MajorVersion": 2026,
+      "MinorVersion": 12,
+      "BuildVersion": 22,
+      "RevisionVersion": 2625,
+      "ReleaseType": "RC",
+      "ReleaseDate": 1797968058,
+      "HardStop": -1,
+      "TargetEnvironment": "Production",
+      "Packages": [
+        {
+          "Platform": "Linux",
+          "Architecture": "Arm",
+          "Url": "https://release.enclave.io/enclave_linux-arm-unstable-2026.12.22.2625.tar.gz",
+          "Hash": "stxGwwczP01j/Hkw3TvwvRHcLKa2dKz/nWL3pmMITQ8=",
+          "HashAlg": "Sha256"
+        },
+        {
+          "Platform": "Linux",
+          "Architecture": "Arm64",
+          "Url": "https://release.enclave.io/enclave_linux-arm64-unstable-2026.12.22.2625.tar.gz",
+          "Hash": "zSBQmavHB4xBWJ+uG6NZtv153g3dzlAIIOg3777VAAc=",
+          "HashAlg": "Sha256"
+        },
+        {
+          "Platform": "Linux",
+          "Architecture": "X64",
+          "Url": "https://release.enclave.io/enclave_linux-x64-unstable-2026.12.22.2625.tar.gz",
+          "Hash": "S8jHbOsAqK1byda5zQDIArKnP7jv7l6GtRzguMNWvE4=",
+          "HashAlg": "Sha256"
+        }
+      ],
+      "ReleaseNotes": null
     }
   ]
 }
