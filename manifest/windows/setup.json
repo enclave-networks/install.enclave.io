@@ -6145,6 +6145,40 @@
         }
       ],
       "ReleaseNotes": null
+    },
+    {
+      "MajorVersion": 2026,
+      "MinorVersion": 12,
+      "BuildVersion": 30,
+      "RevisionVersion": 2267,
+      "ReleaseType": "RC",
+      "ReleaseDate": 1798640864,
+      "HardStop": -1,
+      "TargetEnvironment": "Production",
+      "Packages": [
+        {
+          "Platform": "Windows",
+          "Architecture": "X64",
+          "Url": "https://release.enclave.io/enclave_setup-rc-2026.12.30.2267.exe",
+          "Hash": "PuFQ/rbgblG74FWewPK5zOgYcthLSSrdDSgsWyyAIWk=",
+          "HashAlg": "Sha256"
+        },
+        {
+          "Platform": "Windows",
+          "Architecture": "X86",
+          "Url": "https://release.enclave.io/enclave_setup-rc-2026.12.30.2267.exe",
+          "Hash": "PuFQ/rbgblG74FWewPK5zOgYcthLSSrdDSgsWyyAIWk=",
+          "HashAlg": "Sha256"
+        },
+        {
+          "Platform": "Windows",
+          "Architecture": "Arm64",
+          "Url": "https://release.enclave.io/enclave_setup-rc-2026.12.30.2267.exe",
+          "Hash": "PuFQ/rbgblG74FWewPK5zOgYcthLSSrdDSgsWyyAIWk=",
+          "HashAlg": "Sha256"
+        }
+      ],
+      "ReleaseNotes": null
     }
   ]
 }

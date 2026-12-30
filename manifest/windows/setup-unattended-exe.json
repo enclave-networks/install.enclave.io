@@ -4989,6 +4989,33 @@
         }
       ],
       "ReleaseNotes": null
+    },
+    {
+      "MajorVersion": 2026,
+      "MinorVersion": 12,
+      "BuildVersion": 30,
+      "RevisionVersion": 2267,
+      "ReleaseType": "RC",
+      "ReleaseDate": 1798640862,
+      "HardStop": -1,
+      "TargetEnvironment": "Production",
+      "Packages": [
+        {
+          "Platform": "Windows",
+          "Architecture": "X64",
+          "Url": "https://release.enclave.io/enclave-setup-unattended-x64-rc-2026.12.30.2267.exe",
+          "Hash": "UESrk0Oqyplc0lzi0EyjvFom0rWZ11eF/7jVLIhHVg4=",
+          "HashAlg": "Sha256"
+        },
+        {
+          "Platform": "Windows",
+          "Architecture": "X86",
+          "Url": "https://release.enclave.io/enclave-setup-unattended-x86-rc-2026.12.30.2267.exe",
+          "Hash": "M9oxk1uJ+rIqFspMyGrElEIA5FPq4SHqVGpAmf2qSQ4=",
+          "HashAlg": "Sha256"
+        }
+      ],
+      "ReleaseNotes": null
     }
   ]
 }
